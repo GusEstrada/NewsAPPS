@@ -53,7 +53,7 @@ val listaNoticias = listOf(
 fun PantallaNoticias() {
     Column(modifier = Modifier.fillMaxSize()) {
 
-        // Barra superior con buscador
+
         TextField(
             value = "",
             onValueChange = {},
@@ -87,7 +87,6 @@ fun PantallaNoticias() {
             )
         }
 
-        // Últimas noticias (solo texto, fondo morado)
         Text(
             text = "Últimas noticias",
             modifier = Modifier.padding(8.dp)
@@ -116,7 +115,6 @@ fun PantallaNoticias() {
             }
         }
 
-        // Alrededor del mundo (tarjetas con "imagen" simulada)
         Text(
             text = "Alrededor del mundo",
             modifier = Modifier.padding(8.dp)
@@ -135,7 +133,6 @@ fun PantallaNoticias() {
     }
 }
 
-// Tarjeta de noticias para el grid
 @Composable
 fun cardabajo(noticia: Noticia) {
     Card (
@@ -153,7 +150,6 @@ fun cardabajo(noticia: Noticia) {
                     .background(Color.Gray)
             )
 
-            // Tarjeta para el título
             Box(
                 modifier = Modifier
                     .align(Alignment.BottomCenter)
